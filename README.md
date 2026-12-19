@@ -1,2 +1,2 @@
-# Akil-s-hithaani-invite-portal
-The Site is a hithanee invite portal for guests to invite themselves.
+# Akils-hithaani-invite-portal
+The Site is a hithaanee invite portal for guests to invite themselves.
