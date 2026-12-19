@@ -1,0 +1,75 @@
+.title-para {
+  background: hsl(230, 100%, 94%);
+  color: #1e2247;
+  padding: 28px 32px;
+  border: 1px solid rgba(129, 131, 252, 0.35);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(30, 34, 71, 0.12);
+}
+
+.title {
+  margin: 0 0 14px;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: underline;
+  text-decoration-color: #8183fc;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 6px;
+}
+
+#explanation {
+  margin: 0;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: #2b2f5c;
+}
+
+.portal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #8183fc 0%, #6366f1 100%);
+  padding: 28px 32px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(99, 102, 241, 0.32);
+  margin-top: 32px;
+}
+
+.portal #portal-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.45em 1em;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  color: bisque;
+  text-decoration: none;
+  background-color: rgba(24, 26, 56, 0.35);
+  border: 2px solid bisque;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: transform 0.18s ease, background-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.portal #portal-link:hover {
+  color: #2b2f5c;
+  background-color: bisque;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  transform: translateY(-2px);
+}
+
+.portal #portal-link:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+.portal #portal-link:focus-visible {
+  outline: 3px solid bisque;
+  outline-offset: 4px;
+}
